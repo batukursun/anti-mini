@@ -1,6 +1,6 @@
 # Anti Mini
 
-Windows 10/11 (64 bit) için hafif, yalnızca okuyan sistem durumu ve rapor uygulaması.
+Windows 10/11 (64 bit) için hafif sistem durumu, rapor ve dosya gönderme uygulaması. Bilgisayarın ayarlarını ve Bodor klasörlerini değiştirmez.
 
 Bu depo yalnızca imzalı kurulum dosyalarını içerir. Kaynak kod burada yer almaz.
 
